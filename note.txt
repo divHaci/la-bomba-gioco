@@ -1,0 +1,17 @@
+# 10 | 31 dicembre 2026
+Nuovo modulo, Azione da gol, al posto del pulsante rosso: tre tocchi, ognuno passa nel suo stile, e il terzo tira.
+Tempi di tutti i livelli ricalcolati.
+Scegli il colore del tuo personaggio: ce ne sono dieci, da Gioca con gli amici.
+Con Ctrl ti abbassi, in tutte e due le stanze. Gli amici ti vedono.
+Sopra al vetro c'è il tabellone dei tentativi. Conta anche quando torni in vita.
+Nel primo livello impari a spegnere la cassa. Il cartello non c'è più.
+Al posto del murales c'è il poster di Pierpablo, accanto al cabinato.
+In lavanderia, accanto a The Rock, c'è il cartonato di Hasbulla.
+Nella libreria c'è una foto nuova: avvicinati e toccala.
+A ogni aggiornamento questa finestra ti dice cosa è cambiato.
+# 9 | 31 dicembre 2026
+La chat può salvarti: quando esplodi, una volta su dieci ha 15 secondi per votare W o L.
+In lavanderia c'è uno schermo con le chat delle quattro dirette.
+In tre giocatori i livelli sono più equilibrati e danno più tempo.
+Nel menu dei livelli c'è Ricomincia da zero.
+Se il gioco è ancora aperto, l'aggiornamento aspetta che lo chiudi.
