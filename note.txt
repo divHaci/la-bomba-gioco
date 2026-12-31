@@ -5,6 +5,7 @@ In tre il tempo adesso è lo stesso che in due, così i record si possono confro
 Azione da gol: se tiri verso la porta giusta e te la parano non è più errore, riprovi e basta. È errore solo la porta sbagliata.
 Vola Pesh!: a terra adesso rimbalzi tre volte prima di fermarti. Ci sono meno animali e molte meno poiane.
 Sulla bomba, cliccare uno spazio vuoto non ti porta più al modulo che sta dietro.
+Con gli amici, se il collegamento fra due di voi cade, adesso si riprende da solo in pochi secondi.
 # 12 | 31 dicembre 2026
 Sulla scrivania c'è un mixer, con il microfono attaccato. Funziona: cliccalo per volumi, muto e suoni.
 Vola Pesh! è rifatto: rimbalzi che valgono sempre di più, tre tiri uno dopo l'altro, una riserva d'ali sola.
