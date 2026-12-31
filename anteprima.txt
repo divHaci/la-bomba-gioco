@@ -1,3 +1,3 @@
-11
-003e125f3c9b38ccbff6bae4f6a2e17833395d0000e63cb22cac29179cccb8dd
-https://raw.githubusercontent.com/divHaci/la-bomba-gioco/main/indici/11.dat
+12
+e681a010a277bbe6cd8612162d0708969083033ac7633babe56127b657e06706
+https://raw.githubusercontent.com/divHaci/la-bomba-gioco/main/indici/12.dat
