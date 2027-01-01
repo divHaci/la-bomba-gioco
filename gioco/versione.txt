@@ -1,5 +1,5 @@
-18
-0e0ce57223d533b747badf893a97c57e7ac320f5c73f7c5489d97d476ce31a59
-https://divhaci.github.io/la-bomba-gioco/gioco/18.dat
-https://raw.githubusercontent.com/divHaci/la-bomba-gioco/main/indici/18.dat
+19
+bd593b4b077e8089e7228b73a602d9410db8964f71d2677438516bdc49c1caf1
+https://divhaci.github.io/la-bomba-gioco/gioco/19.dat
+https://raw.githubusercontent.com/divHaci/la-bomba-gioco/main/indici/19.dat
 specchio https://raw.githubusercontent.com/divHaci/la-bomba-gioco/main/pezzi/ https://github.com/divHaci/la-bomba-gioco/releases/download/gioco/
