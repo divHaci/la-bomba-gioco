@@ -350,7 +350,7 @@ body.dopo #mini{justify-content:flex-end}body.dopo #mini .cifre{display:none}bod
   </ol>
   <figure class="blu" role="img" aria-label="La finestra blu di Windows. Prima si preme Ulteriori informazioni, poi compare il tasto Esegui comunque e si preme quello">
    <div><strong>PC protetto da Windows</strong>Windows non conosce questo programma.<br><u class="qui" style="margin-top:14px">Ulteriori informazioni</u><em>Prima qui</em></div>
-   <div>App: Installa La Bomba.exe<br>Autore: sconosciuto<div class="fila"><div><span class="qui">Esegui comunque</span><em>Poi qui</em></div><span>Non eseguire</span></div></div>
+   <div>App: Installa-La-Bomba.exe<br>Autore: sconosciuto<div class="fila"><div><span class="qui">Esegui comunque</span><em>Poi qui</em></div><span>Non eseguire</span></div></div>
   </figure>
  </div>
  <div class="casi">
@@ -467,7 +467,7 @@ function tasti() {
   $$('[data-link]').forEach(a => {
     if (telefono) { a.href = '#'; a.onclick = manda; a.firstChild.data = 'Mandati il link'; $('small', a).textContent = 'Si gioca solo su PC Windows'; return; }
     if (c) {
-      a.href = C.download; a.download = C.nome || ''; a.removeAttribute('aria-disabled');
+      a.href = C.download; if (C.nome) a.download = C.nome; a.removeAttribute('aria-disabled');
       a.onclick = () => { $('#browser').classList.add('su'); setTimeout(() => $('#installare').scrollIntoView(), 700); };
     } else a.setAttribute('aria-disabled', 'true');
     a.classList.toggle('spento', !c);
