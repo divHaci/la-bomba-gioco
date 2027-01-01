@@ -285,24 +285,39 @@ figcaption{margin-top:10px;font-weight:600}
 
 <style>
 #installare{background:var(--giallo);padding:clamp(40px,6vw,84px) var(--lato) clamp(48px,7vw,100px)}
-.passi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:36px clamp(28px,5vw,80px);align-items:center;margin-top:30px}
-.passi ol{margin:0;padding:0;list-style:none;counter-reset:p;display:grid;gap:22px}
+#installare h2+p{margin-top:14px;font-size:20px}
+.passi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:40px clamp(28px,5vw,80px);align-items:start;margin-top:34px}
+.passi ol{margin:0;padding:0;list-style:none;counter-reset:p;display:grid;gap:26px}
 .passi li{display:grid;grid-template-columns:58px minmax(0,1fr);gap:18px;align-items:start;counter-increment:p}
 .passi li::before{content:counter(p);display:grid;place-items:center;height:58px;border-radius:8px;background:#000;color:var(--giallo);font:400 32px/1 Anton,Impact,sans-serif}
-.passi li p{padding-top:4px}
-.passi b{font-weight:700}
-.finestrella{background:#f3f3f3;border-radius:10px;border:2px solid #000;overflow:hidden;font-size:16px;line-height:1.4}
-.finestrella>div:first-child{display:flex;justify-content:space-between;padding:10px 14px;background:#fff;font-weight:600}
-.finestrella dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;margin:0;padding:16px 16px 14px;background:#fff;border-block:1px solid #ddd}
-.finestrella dt{color:#555}.finestrella dd{margin:0}
-.spunta{position:relative;display:inline-flex;align-items:center;gap:9px;font-weight:600;margin-top:8px}
-.spunta::before{content:"";width:20px;height:20px;border-radius:4px;background:#0a5fd0 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='m4.5 10.5 3.6 3.6 7.4-8' fill='none' stroke='%23fff' stroke-width='2.4'/%3E%3C/svg%3E")}
-.spunta::after{content:"";position:absolute;inset:-9px -16px;border:4px solid var(--rosso);border-radius:50%}
-.finestrella>div:last-child{display:flex;justify-content:flex-end;padding:12px 14px}
-.finestrella>div:last-child span{padding:5px 26px;border-radius:5px;background:#0a5fd0;color:#fff;font-weight:600}
-.piede{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:24px clamp(28px,5vw,80px);align-items:center;margin-top:clamp(36px,5vw,60px)}
-.piede p+p{margin-top:10px}
-@media (max-width:860px){.passi,.piede{grid-template-columns:minmax(0,1fr)}}
+.passi li>div{padding-top:3px;max-width:58ch}
+.passi li>div>b{display:block;font-weight:700;font-size:20px;line-height:1.3}
+.passi li p+p{margin-top:8px}
+.passi .vano{margin-top:14px;max-width:420px}
+.aiuto{margin-top:16px}
+/* la finestra di Windows, disegnata: prima e dopo il primo clic */
+.blu{margin:0;border-radius:10px;border:2px solid #000;overflow:hidden;background:#0b5cad;color:#fff;font-size:16px;line-height:1.4}
+.blu>div{padding:20px 22px 24px}
+.blu>div+div{border-top:2px dashed rgba(255,255,255,.55)}
+.blu strong{display:block;font-size:23px;line-height:1.2;font-weight:600;margin-bottom:8px}
+.blu .fila{display:flex;justify-content:flex-end;gap:14px;margin-top:26px}
+.blu .fila{align-items:flex-start}
+.blu .fila span{padding:6px 18px;border:2px solid #fff;font-weight:600}
+.blu u{text-underline-offset:3px}
+.blu .qui{position:relative;display:inline-block;font-weight:700}
+.blu .qui::before{content:"";position:absolute;inset:-9px -14px;border:4px solid var(--giallo);border-radius:50%}
+.blu .fila .qui::before{inset:-13px -14px}
+.blu em{display:block;font:400 21px/1 Anton,Impact,sans-serif;color:var(--giallo);margin:22px 0 0}
+/* domande */
+.casi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,80px);margin-top:clamp(36px,5vw,60px);align-items:start}
+.casi details{border-top:3px solid #000;padding:14px 0}
+.casi summary{cursor:pointer;font-weight:700;font-size:20px;line-height:1.3;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.casi summary::-webkit-details-marker{display:none}
+.casi summary::after{content:"+";font:400 28px/.9 Anton,Impact,sans-serif}
+.casi details[open] summary::after{content:"\2212"}
+.casi details p{margin-top:8px}
+@media (max-width:860px){.passi,.casi{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:480px){.blu .fila{gap:10px}.blu .fila span{padding:6px 11px;font-size:15px;white-space:nowrap}}
 footer{background:#000;color:#bdb8ae;padding:34px var(--lato) 40px;font-size:16px}
 footer .dentro{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px 26px;align-items:center}
 footer img{width:72px;height:72px}
@@ -318,28 +333,36 @@ footer p+p{margin-top:6px;font-size:15px}
 body.dopo #mini{justify-content:flex-end}body.dopo #mini .cifre{display:none}body.dopo #mini a{background:var(--rosso);color:#fff}
 </style>
 <section id="installare"><div class="dentro">
- <h2>Come si installa</h2>
+ <h2>Si installa da solo</h2>
+ <p>Scarichi un file piccolo e al resto pensa lui. Niente da estrarre, nessun account.</p>
  <div class="passi">
   <ol>
-   <li><p><b>Scarica lo zip</b> da questa pagina, non da altri siti.</p></li>
-   <li><p><b>Tasto destro sullo zip, Proprietà.</b> In basso spunta "Annulla blocco" e premi OK. Fallo prima di estrarre: così Windows non ti ferma dopo.</p></li>
-   <li><p><b>Estrai tutta la cartella</b> e apri "La Bomba.exe". Il manuale in PDF è lì dentro.</p></li>
+   <li><div><b>Scarica "Installa La Bomba" e aprilo</b>
+    <div class="vano" data-vano>
+     <a class="tasto" data-link>Scarica La Bomba<small></small></a>
+     <button class="sportello" type="button"><span class="anta"></span><span class="anta"></span><b>Si apre il 4 gennaio</b></button>
+    </div>
+    <p class="aiuto" id="browser" hidden></p></div></li>
+   <li><div><b>Compare una finestra blu? È normale</b>
+    <p>Premi "Ulteriori informazioni", poi "Esegui comunque". Esce perché il gioco è appena nato e Windows non lo conosce ancora.</p></div></li>
+   <li><div><b>Premi "Installa"</b>
+    <p>Scarica il gioco (<span data-gioco>750 MB</span>), mette l'icona sul desktop e lo apre. Se cade la connessione riparte da dov'era arrivato.</p></div></li>
   </ol>
-  <div class="finestrella" role="img" aria-label="La finestra Proprietà di Windows con la casella Annulla blocco spuntata">
-   <div><span>Proprietà - La Bomba.zip</span><span>✕</span></div>
-   <dl><dt>Tipo di file:</dt><dd>Cartella compressa (.zip)</dd><dt>Dimensioni:</dt><dd data-peso>circa 780 MB</dd><dt>Sicurezza:</dt><dd>Il file proviene da un altro computer.<br><span class="spunta">Annulla blocco</span></dd></dl>
-   <div><span>OK</span></div>
-  </div>
+  <figure class="blu" role="img" aria-label="La finestra blu di Windows. Prima si preme Ulteriori informazioni, poi compare il tasto Esegui comunque e si preme quello">
+   <div><strong>PC protetto da Windows</strong>Windows non conosce questo programma.<br><u class="qui" style="margin-top:14px">Ulteriori informazioni</u><em>Prima qui</em></div>
+   <div>App: Installa La Bomba.exe<br>Autore: sconosciuto<div class="fila"><div><span class="qui">Esegui comunque</span><em>Poi qui</em></div><span>Non eseguire</span></div></div>
+  </figure>
  </div>
- <div class="piede">
+ <div class="casi">
   <div>
-   <p><b>Se compare la finestra blu di Windows</b> premi "Ulteriori informazioni" e poi "Esegui comunque". Succede perché il gioco è fatto da noi e non ha una firma a pagamento.</p>
-   <p><b>Serve</b> Windows 10 o 11 a 64 bit, una scheda grafica con DirectX 12 e circa 2,5 GB liberi. Per giocare insieme, cuffie con microfono.</p>
-   <p><b>Si aggiorna da solo.</b> Quando esce una versione nuova, "La Bomba.exe" scarica solo quello che è cambiato e vi dice le novità.</p>
+   <details><summary>Che PC serve?</summary><p>Windows 10 o 11 a 64 bit, una scheda grafica con DirectX 12 e 2,5 GB liberi. Per giocare insieme, cuffie con microfono.</p></details>
+   <details><summary>Ho già il gioco, quello dello zip</summary><p>Va bene così: si aggiorna da solo. Se preferisci installare questo puoi farlo, e i livelli vinti te li ritrovi.</p></details>
+   <details><summary>Si aggiorna?</summary><p>Da solo, quando lo apri. Scarica solo quello che è cambiato e ti dice le novità.</p></details>
   </div>
-  <div class="vano" data-vano>
-   <a class="tasto" data-link>Scarica La Bomba<small></small></a>
-   <button class="sportello" type="button"><span class="anta"></span><span class="anta"></span><b>Si apre il 4 gennaio</b></button>
+  <div>
+   <details><summary>Windows lo blocca e non mi fa scegliere</summary><p>È il "Controllo intelligente delle app" di Windows 11: ferma i programmi che non conosce e non permette eccezioni. Per giocare va spento in Sicurezza di Windows, sotto "Controllo delle app e del browser". Vale per tutti i programmi, quindi decidi tu. Dopo lo puoi riaccendere.</p></details>
+   <details><summary>L'antivirus si lamenta</summary><p>Capita con i programmi nuovi e poco diffusi. Controlla di averlo preso da questa pagina e non da un altro sito. Se hai un dubbio, prima di aprirlo fallo analizzare dal tuo antivirus.</p></details>
+   <details><summary>Come si toglie?</summary><p>Dalle Impostazioni di Windows, in App: cerca La Bomba e premi Disinstalla. I livelli vinti restano sul PC.</p></details>
   </div>
  </div>
 </div></section>
@@ -359,7 +382,7 @@ body.dopo #mini{justify-content:flex-end}body.dopo #mini .cifre{display:none}bod
 let C = window.LA_BOMBA;
 const $ = (s, d = document) => d.querySelector(s), $$ = (s, d = document) => [...d.querySelectorAll(s)];
 const calmo = matchMedia('(prefers-reduced-motion:reduce)').matches;
-// #prova nell'indirizzo: il timer finisce dopo dieci secondi, per vedere l'apertura. Il link resta spento
+// #prova nell'indirizzo: il timer finisce dopo dieci secondi, per vedere l'apertura e provare il download
 const prova = location.hash === '#prova';
 // l'ora corre su performance.now(), che non si sposta con l'orologio del PC; "base" la corregge col server
 let base = Date.now() - performance.now(), deriva = base, certo = false, fuori = false;
@@ -418,27 +441,47 @@ function apri(dalVivo) {
     document.body.classList.add('botto'); setTimeout(() => document.body.classList.remove('botto'), 800);
   }
   document.body.classList.add('dopo');
-  $('[data-prima]').innerHTML = prova ? 'Questa è una prova: il tasto non scarica niente.' : (matchMedia('(pointer:coarse) and (max-width:900px)').matches ? 'È un gioco per PC: apri questa pagina dal computer. ' : '') + '<a href="#installare">Come si installa, in tre passi</a>';
-  $('#mini a').textContent = 'Scarica La Bomba';
+  $('[data-prima]').innerHTML = (prova ? 'Questa è la prova del lancio, ma il tasto scarica davvero. ' : '') + (telefono ? 'È un gioco per PC Windows: mandati il link e aprilo dal computer.' : '<a href="#installare">Come si installa, in tre passi</a>');
+  $('#mini a').textContent = telefono ? 'Mandati il link' : 'Scarica La Bomba';
   tasti();
   setTimeout(() => $$('[data-vano]').forEach(v => v.classList.add('aperto')), dalVivo && !calmo ? 650 : 0);
 }
+// Chi guarda dal telefono non puo' installare niente: il tasto gli fa mandare il link al PC
+const telefono = matchMedia('(pointer:coarse)').matches && (/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent) || innerWidth < 900);
+async function manda(e) {
+  e.preventDefault();
+  const url = location.origin + location.pathname, a = e.currentTarget, s = $('small', a);
+  try { if (navigator.share) await navigator.share({ title: 'La Bomba', url }); else { await navigator.clipboard.writeText(url); s.textContent = 'Link copiato: incollalo dove vuoi'; } } catch { /* ha chiuso il foglio della condivisione */ }
+}
+// Ogni browser ferma i file nuovi a modo suo: si spiega solo quello che ha davanti
+const FERMO = [
+  [/Edg\//, 'Se Edge lo ferma: vai col mouse sul file, apri i tre puntini e scegli "Mantieni". Poi "Mostra altro" e "Mantieni comunque".'],
+  [/OPR\//, 'Se Opera lo ferma: apri l\'elenco dei download in alto a destra e scegli di tenere il file.'],
+  [/Firefox\//, 'Se Firefox lo ferma: apri i download in alto a destra, tasto destro sul file e "Consenti download".'],
+  [/Chrome\//, 'Se Chrome lo ferma: apri i download in alto a destra, clicca sul file e scegli di scaricarlo lo stesso.'],
+  [/./, 'Se il browser chiede conferma, scegli di tenere il file.']
+];
 // Se allo zero il link non c'e' ancora si rilegge config.js finche' compare: chi ha la pagina aperta non deve ricaricarla
 function tasti() {
-  const c = !!C.download || prova;
+  const c = !!C.download;
   $$('[data-link]').forEach(a => {
-    if (C.download && !prova) { a.href = C.download; a.removeAttribute('aria-disabled'); } else a.setAttribute('aria-disabled', 'true');
+    if (telefono) { a.href = '#'; a.onclick = manda; a.firstChild.data = 'Mandati il link'; $('small', a).textContent = 'Si gioca solo su PC Windows'; return; }
+    if (c) {
+      a.href = C.download; a.download = C.nome || ''; a.removeAttribute('aria-disabled');
+      a.onclick = () => { $('#browser').classList.add('su'); setTimeout(() => $('#installare').scrollIntoView(), 700); };
+    } else a.setAttribute('aria-disabled', 'true');
     a.classList.toggle('spento', !c);
     a.firstChild.data = c ? 'Scarica La Bomba' : 'Il link arriva a momenti';
-    $('small', a).textContent = c ? C.peso + ', Windows 10 e 11' : 'Compare qui da solo';
+    $('small', a).textContent = c ? 'Gratis, per Windows 10 e 11' : 'Compare qui da solo';
   });
+  if (!telefono) { const b = $('#browser'); b.textContent = FERMO.find(([k]) => k.test(navigator.userAgent))[1]; b.hidden = false; }
   if (!c) setTimeout(() => {
     const n = document.createElement('script');
     n.src = 'config.js?giro=' + Date.now(); n.onload = () => { C = window.LA_BOMBA; n.remove(); tasti(); }; n.onerror = () => { n.remove(); tasti(); };
     document.head.append(n);
   }, 15000);
 }
-$$('[data-peso]').forEach(e => e.textContent = C.peso);
+$$('[data-gioco]').forEach(e => e.textContent = C.gioco);
 $$('.sportello').forEach(b => {
   const scritta = $('b', b), base = scritta.textContent; let t;
   b.onclick = () => {
