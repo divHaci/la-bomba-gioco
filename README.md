@@ -1,3 +1,5 @@
 # La Bomba
 
-Qui ci sono solo gli aggiornamenti automatici del gioco: li scarica il gioco da solo, non serve prendere niente a mano.
+Qui ci sono i file che "Installa La Bomba" e gli aggiornamenti scaricano da soli: non serve prendere niente a mano.
+
+Il gioco si scarica dal sito: https://divhaci.github.io/la-bomba-gioco/
