@@ -1,3 +1,16 @@
+# 22 | 2 gennaio 2027
+Memory tutto nuovo: tre giri, da 3, 4 e 5 caselle, ognuno con la sua colonna del manuale. Parte quando premi VIA e si vede una volta sola: RIVEDI costa 10 secondi.
+Vola Pesh: gli animali sono vivi. La zebra scalcia, la giraffa ti frusta in su col collo, il coccodrillo chiude la bocca, l'elefante barrisce.
+Vola Pesh: più cadi dall'alto, più in alto riparti. La scimmia ti salta in groppa e pesa, finché non rimbalzi su qualcuno.
+Vola Pesh: con gli amici in stanza, lungo la strada trovi le bandiere dei loro record.
+Vola Pesh: il FLAP è pieno solo al primo tiro, e quello che avanza resta. Con R si ricomincia dal primo tiro. Se la bomba esplode mentre giochi, il cabinato riparte da solo.
+Costellazioni: le pareti spariscono e la stanza galleggia nello spazio, con una galassia rossa, verde o blu come il cielo da dire. Si vede anche dalla stanza del manuale.
+Simboli, pianoforte, cavi e altri moduli: sistemati i bordi che sfarfallavano.
+ManuuXO nella batteria: occhiali da sole e palpebre a posto.
+Bandiere: dove scrivi la capitale il cursore è una riga in piedi, più leggera.
+Chat delle dirette: le faccine si vedono, prima uscivano come quadratini.
+Musica del menu nuova, molto più ritmata.
+Se avete stampato il manuale, ristampate le pagine 3 e 15.
 # 21 | 2 gennaio 2027
 Bandiere: adesso è un passaporto. Scrivi la capitale sulla riga e premi il timbro: APPROVATO o RESPINTO.
 Simboli: le foto sono appese nella camera oscura. Toccale nell'ordine giusto e la molletta diventa verde.
