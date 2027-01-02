@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
  <url>
   <loc>https://divhaci.github.io/la-bomba-gioco/</loc>
-  <lastmod>2027-01-02T05:07:00+01:00</lastmod>
+  <lastmod>2027-01-02T05:43:00+01:00</lastmod>
   <image:image><image:loc>https://divhaci.github.io/la-bomba-gioco/condividi.jpg</image:loc></image:image>
   <image:image><image:loc>https://divhaci.github.io/la-bomba-gioco/img/vista-bomba.webp</image:loc></image:image>
   <image:image><image:loc>https://divhaci.github.io/la-bomba-gioco/img/vetro.webp</image:loc></image:image>
@@ -12,7 +12,7 @@
    <video:description>Uno ha la bomba, gli altri hanno il manuale. Potete solo parlarvi. Gratis per PC dal 4 gennaio 2027.</video:description>
    <video:content_loc>https://divhaci.github.io/la-bomba-gioco/trailer.mp4</video:content_loc>
    <video:duration>76</video:duration>
-   <video:publication_date>2027-01-02T05:07:00+01:00</video:publication_date>
+   <video:publication_date>2027-01-02T05:43:00+01:00</video:publication_date>
   </video:video>
  </url>
 </urlset>
